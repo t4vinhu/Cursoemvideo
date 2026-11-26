@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <style>
+        div#area{
+            display: flex;
+            font: bold 18px Arial;
+            background-color: rgb(167, 214, 255);
+            width: 150px;
+            height: 150px;
+            padding: 10px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="area">
+        Clique aqui
+    </div>
+    <script>
+        var click = document.getElementById('area')
+        click.addEventListener('click', buttonClick)
+        click.addEventListener('mouseenter', Hover)
+
+        function buttonClick(){
+            click.innerText = 'Se você pode ver esta mensagem, o código funcinou.'
+        }
+        function Hover(){
+            click.innerText = 'Quase lá...'
+        }
+
+        /*
+        Eventos DOM são todos possíveis acontecimento com um elemento.
+
+        No caso da div acima, os eventos mais comuns são os de mouse:
+        mouseenter: pôr o cursor acima da div
+        mousemove: mover o cursor acima da div
+        mousedown: clicar e segurar
+        mouseup: soltar após clicar e segurar
+        click: clique
+        mouseout: remover o cursor de cima da div
+
+        - Para mais informações: site da MDN
+
+        Funções são conjuntos de códigos que só vão ser executados quando um evento ocorrer.
+        Toda função tem um nome da sua escolha. Ex: loremIpsum()
+        */
+    </script>
+</body>
+</html>

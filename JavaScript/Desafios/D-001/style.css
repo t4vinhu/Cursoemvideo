@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+body{
+    background-image: linear-gradient(#0463ca, #9eecff);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 96vh;
+}
+
+header, footer{
+    text-align: center;
+    color: white;
+}
+
+section{
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.345);
+}
+
+div#texto{
+    padding: 8px;
+}
+div.imagem{
+    border-radius: 50%;
+    overflow: hidden;
+}

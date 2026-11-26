@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <style>
+        body{
+            background-color: cadetblue;
+            font: normal 1.5rem arial;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Document Object Model</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, corrupti tempore ad consequuntur qui laborum numquam in officiis omnis voluptas libero delectus asperiores velit fugit nostrum illum, voluptatibus dolorem ex.</p>
+    <p>Lorem, ipsum dolor sit amet consectetur <strong>adipisicing</strong> elit. Consequuntur aspernatur cupiditate, repudiandae error dicta dolores labore illo eveniet. Cum molestias et consequatur doloribus rem temporibus nostrum quidem dolore, molestiae nesciunt.</p>
+    <div id="msg">clique aqui</div>
+
+    <script>
+        var p1 = window.document.getElementsByTagName('p')[1]
+        p1.style.color = 'blue'
+        window.document.write('O elemento selecionado diz: ' + p1.innerHTML)
+        document.querySelector('div#msg')
+        /*
+        Document Object Model (DOM) é uma espécie de árvore genealógica para um documento e seus elementos, ele funciona apenas com JavaScript dentro de um navegador.
+
+        Todo documento parte de uma raiz chamada window:
+        window > document (entre outras coisas, incluindo location e history) > html > head, body > quaisquer tags dentro desses campos
+
+        Elementos do DOM podem ser selecionados por tag, ID, nome, classe ou seletor:
+        - getElementsByTagName()[]
+        - getElementByID()
+        - getElementsByName()[]
+        - getElementsByClassName()[]
+        - querySelector()
+        */
+    </script>
+</body>
+</html>

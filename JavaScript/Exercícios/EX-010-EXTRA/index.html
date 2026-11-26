@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gov</title>
+</head>
+<body>
+    <h1>Pesquisa de Nacionalidade</h1>
+    <label for="pais">Qual é o seu país de nascença? </label><input type="text" name="pais" id="ipais">
+    <input type="button" value="Verificar" onclick="verify()">
+
+    <div id="res">
+
+    </div>
+
+    <script>
+        function verify(){
+            var país = document.getElementById('ipais')
+            var país2 = país.value
+            var res = document.querySelector('div#res')
+            if (país2 = 'Brasil'){
+                res.innerHTML = '<p>Você é brasileiro.</p>'
+            } else{
+                res.innerHTML = '<p>Você é estrangeiro.</p>'
+            }
+        }
+    </script>
+</body>
+</html>
